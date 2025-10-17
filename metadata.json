@@ -1,0 +1,5 @@
+{
+  "name": "Kalkulator Sistem Persamaan Linear",
+  "description": "Aplikasi web untuk menyelesaikan sistem persamaan linear dengan tiga atau empat variabel menggunakan aturan Cramer. Masukkan koefisien dan temukan solusinya secara instan.",
+  "requestFramePermissions": []
+}
